@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+🇫🇷 [Lire en français](README.fr.md)
+
 # Energy Languages — INR edition
 
 [![Regression tests](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages/actions/workflows/runner-tests.yml/badge.svg?branch=main)](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages/actions/workflows/runner-tests.yml)

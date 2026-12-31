@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-blanc.svg">
+    <img src="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-couleur.svg" alt="Institut du Numérique Responsable" width="300">
+  </picture>
+</p>
+
+🇫🇷 [Lire en français](README.fr.md)
+
 # Energy Languages — INR edition
 
 [![Regression tests](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages/actions/workflows/runner-tests.yml/badge.svg?branch=main)](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages/actions/workflows/runner-tests.yml)
